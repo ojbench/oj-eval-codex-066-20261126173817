@@ -28,3 +28,12 @@ submit `src.hpp` so the judge can compile it with its own test drivers. The loca
 CMake executable is a regression-test driver, not an input-processing solution.
 The supplied client's missing `submit_code` method was restored to enable its
 documented submission command.
+
+## Online judge result
+
+- Submission: `879514` (problem `2090`, language `cpp`).
+- Submitted implementation commit: `7a037f286bce3f2f80e4f91847ba34b129f9b37a`.
+- Result: **Accepted, 100/100**, all five groups passed (20 points each).
+- Attempts used: **1 of 5**.
+- The remote commit was verified before submission. No repository changes or
+  pushes were made while judging was in progress.
